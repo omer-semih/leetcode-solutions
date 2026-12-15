@@ -1,1 +1,11 @@
 .DS_Store
+
+# Claude Code
+.claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# compiled Java
+*.class
